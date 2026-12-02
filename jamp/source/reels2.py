@@ -591,9 +591,9 @@ class Terminal(Base):  # command line typing
 STYLES = dict(ticker=Ticker, cards=Cards, split=Split, chat=Chat, timeline=Timeline, words=Words, ledger=Ledger,
               editorial=Editorial, viewfinder=Viewfinder, blueprint=Blueprint, terminal=Terminal)
 
-RE = dict(word="PLOT", area="Hoskote · Whitefield · KR Puram · Budigere")
-AS = dict(word="GST", area="Hoskote · Whitefield · KR Puram · Mahadevapura")
-IT = dict(word="IT", area="Mahadevapura · Whitefield · KR Puram · Hoodi")
+RE = dict(word="PLOT", area="Plots, villas and land in Hoskote")
+AS = dict(word="GST", area="Mahadevapura + 10 km · Whitefield · KR Puram · Hoodi")
+IT = dict(word="IT", area="Mahadevapura + 10 km · Whitefield · KR Puram · Hoodi")
 REELS = [
  dict(RE, id="RE01_Next_Whitefield", style="ticker", brand="JAMP Real Estate",
       pal=dict(bg="#FFF6E5", ink="#1B3A2A", acc="#F08A24", acc_ink="#FFFFFF"),
@@ -653,11 +653,11 @@ REELS = [
       cap="Audit season, without the stress."),
  dict(AS, id="AS05_New_Business", style="split", brand="JAMP Associates",
       pal=dict(bg="#EEF4FF", ink="#0B1F44", acc="#1E40AF", acc_ink="#FFFFFF"),
-      kicker="Starting a shop or firm in Hoskote?", hook_lines=["New business?", "Get GST-ready", "from day one."],
+      kicker="Starting a shop or firm near Mahadevapura?", hook_lines=["New business?", "Get GST-ready", "from day one."],
       follow_q="Know someone starting a business?",
       title="We set you up", pts=["GST registration", "Udyam (MSME) registration", "Books and filings from day one"],
       offer=("START RIGHT", "Registrations and monthly compliance in one place", "Clear fees, quoted upfront."),
-      cap="New business in Hoskote? Get GST-ready from day one."),
+      cap="New business near Mahadevapura? Get GST-ready from day one."),
  dict(IT, id="IT01_Slow_Laptop", style="words", brand="JAMP Technologies", wfont="anton",
       pal=dict(bg="#111111", ink="#FFFFFF", acc="#22D3EE", acc_ink="#0A0A0A", flash_ink="#FFFFFF"),
       flash=["#E11D48", "#111111", "#0891B2"],
