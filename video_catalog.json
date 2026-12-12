@@ -1,0 +1,417 @@
+[
+ {
+  "file": "GoodShepherd_2_Founder_Story.mp4",
+  "sha": "b16d69281c9b6110d357afbfc6b8c72a58a9c944",
+  "opening_line": ""
+ },
+ {
+  "file": "GoodShepherd_5_Home_Still_Home.mp4",
+  "sha": "0c2d10adea3473b01a7f8400e464bd2107e18864",
+  "opening_line": ""
+ },
+ {
+  "file": "GoodShepherd_6_Home_Still_Home_Sunrise.mp4",
+  "sha": "4a21e9bd8845ea8b0488301c39e137a9819da3d4",
+  "opening_line": ""
+ },
+ {
+  "file": "GoodShepherd_7_Live_View_Sunrise.mp4",
+  "sha": "1acb264b0af9acc34ad3e7c34a74dd2460e97de0",
+  "opening_line": ""
+ },
+ {
+  "file": "GoodShepherd_8_Live_View_CCTV.mp4",
+  "sha": "a4032504f90c97c51dfc5b5ff5789f4122bd6219",
+  "opening_line": ""
+ },
+ {
+  "file": "batch2/GoodSamaritan_GS01_Property_Tax.mp4",
+  "sha": "1fe1a5450a4e15e9320e9211706cd6f545957e3a",
+  "opening_line": "Is your property tax in India paid this year?"
+ },
+ {
+  "file": "batch2/GoodSamaritan_GS02_Late_Rent.mp4",
+  "sha": "39dcfb6e0f992fec0290f96e2ee51bdd23682bbe",
+  "opening_line": "Rent late again? We follow up, so you don't have to."
+ },
+ {
+  "file": "batch2/GoodSamaritan_GS03_Termites.mp4",
+  "sha": "dc6eda5c950720ff0e701bd0ac328666b3187439",
+  "opening_line": "Termites work quietly. We catch them early."
+ },
+ {
+  "file": "batch2/GoodSamaritan_GS04_Renovation.mp4",
+  "sha": "07462820555a35f40d793afcb612bd461ffb5f8b",
+  "opening_line": "Renovating your home in India from abroad? We're on site."
+ },
+ {
+  "file": "batch2/GoodSamaritan_GS05_Paperwork.mp4",
+  "sha": "1ca01e91b063ea02761fe419bdc22ea1b71373df",
+  "opening_line": "Papers to sign in India? Don't fly back."
+ },
+ {
+  "file": "batch2/JAMP_AS06_Year_End.mp4",
+  "sha": "248c0b51995263b503406b5e8b3bd04d686110d9",
+  "opening_line": "March 31 is closer than you think."
+ },
+ {
+  "file": "batch2/JAMP_AS07_TDS.mp4",
+  "sha": "bc3a30aa15622ea1e0f46074bc20d54beb2147a5",
+  "opening_line": "TDS deducted? Returns are due every quarter."
+ },
+ {
+  "file": "batch2/JAMP_AS08_PF_ESI.mp4",
+  "sha": "70e226e31377d9f15cf96fc80f30919676c4c03c",
+  "opening_line": "Hiring staff? Get PF and ESI right."
+ },
+ {
+  "file": "batch2/JAMP_AS09_E_Way_Bill.mp4",
+  "sha": "5cafac091eca6e1a60327a4b8f605b6acd90c1db",
+  "opening_line": "Moving goods? Don't skip the e-way bill."
+ },
+ {
+  "file": "batch2/JAMP_AS10_Professionals.mp4",
+  "sha": "1bc0628b297c7139ebb3006ab9b60d9d3e9b5343",
+  "opening_line": "Doctor, consultant or freelancer? We handle your taxes."
+ },
+ {
+  "file": "batch2/JAMP_IT06_WiFi.mp4",
+  "sha": "0d0e34c82aa45769e1038cda2b7879fabdae0b5f",
+  "opening_line": "Weak Wi-Fi in the back room? We fix that."
+ },
+ {
+  "file": "batch2/JAMP_IT07_Printer.mp4",
+  "sha": "e34c60f01cbb9cf815167ee1db5ed411fcab1b0b",
+  "opening_line": "Printer down again? We keep it running."
+ },
+ {
+  "file": "batch2/JAMP_IT08_New_Laptop.mp4",
+  "sha": "099adefbaa6326005aab08acb92c65f81e21dabf",
+  "opening_line": "New laptop? Set it up right from day one."
+ },
+ {
+  "file": "batch2/JAMP_IT09_AMC.mp4",
+  "sha": "96f7c57188391073edcdc82836ae022201d3c62f",
+  "opening_line": "One contract. All your IT. All year."
+ },
+ {
+  "file": "batch2/JAMP_IT10_Fake_Email.mp4",
+  "sha": "4e7642e768e3db5f5ae8327543ed684987357ff0",
+  "opening_line": "That 'urgent' payment email? Stop. Check."
+ },
+ {
+  "file": "batch2/JAMP_RE06_Plot_Loan.mp4",
+  "sha": "881a6cb32efe05cbcb6a5a0af438d1973574fb62",
+  "opening_line": "Planning to buy a plot in Hoskote on a loan?"
+ },
+ {
+  "file": "batch2/JAMP_RE07_Site_Checklist.mp4",
+  "sha": "467d23a4fc1af8bad73f4bb5755f1a8424a63700",
+  "opening_line": "4 things to check on a site visit."
+ },
+ {
+  "file": "batch2/JAMP_RE08_Buy_From_Abroad.mp4",
+  "sha": "786af99fd029cbf96671e7c02260c9d0b994ca53",
+  "opening_line": "Buying a plot in Hoskote from abroad?"
+ },
+ {
+  "file": "batch2/JAMP_RE09_First_Plot.mp4",
+  "sha": "6e9d36890b815959784dcbd7d1c4e854b70e9521",
+  "opening_line": "Buying your first plot? Start here."
+ },
+ {
+  "file": "batch2/JAMP_RE10_Villas.mp4",
+  "sha": "2b7891eb0dc0a6d648a1c4d9f3555173ad4412f2",
+  "opening_line": "A villa with room to grow, in Hoskote."
+ },
+ {
+  "file": "batch2/JAMP_RE11_NRI_Sell_Land.mp4",
+  "sha": "ac44a7551e8981cc6291056f4deb2f6595d5b8bd",
+  "opening_line": "Own land in Hoskote but live abroad? Sell without flying back."
+ },
+ {
+  "file": "batch2/JAMP_RE12_Why_NRIs_Hoskote.mp4",
+  "sha": "4d4b3b7660feac334e76f94eb02a4c7d392eed1a",
+  "opening_line": "Why NRIs are looking at Hoskote."
+ },
+ {
+  "file": "batch2/JAMP_RE13_NRI_Four_Steps.mp4",
+  "sha": "ff6af3b03052a3bb81d778fcec3fd1ee0dbdd037",
+  "opening_line": "Living abroad? Buy in Hoskote in 4 steps."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day01_Rain.mp4",
+  "sha": "7609447c8d51a34bd252b5e71e6e88f00878334e",
+  "opening_line": "Rain is here. Is your home in India ready? We check it before the rain does."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day02_Advance.mp4",
+  "sha": "d53bba440f2b2183f644ee932484a10ae4738033",
+  "opening_line": "Never pay 100% advance for work back home. Or let us handle it for you."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day03_Empty_House.mp4",
+  "sha": "f75d6c7098a8e50050217621751e2fe1978a8819",
+  "opening_line": "An empty house is never free. We keep your home cared for."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day04_Tenant_Moved_Out.mp4",
+  "sha": "eb16960c68853d8b2ba3e664b208f88f2f9953a3",
+  "opening_line": "Tenant moved out. Now what? Ready for the next family."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day05_Parents.mp4",
+  "sha": "c6d756d913dbe11635d77a94798c82d3cc4a6a83",
+  "opening_line": "Your parents shouldn’t have to chase plumbers. We handle it, so they don’t have to."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day06_Selling.mp4",
+  "sha": "db3fcad71dd1ff6ec0441b9e72f22a63c8a4aeee",
+  "opening_line": "Selling property in India from abroad? No flights. No stress."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day07_Buying.mp4",
+  "sha": "1fa5044c71a53e6270b79c93747f9645f45f31d0",
+  "opening_line": "Buying a home back in India? Don’t buy blind. See it clearly before you decide."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day08_Rental_Agreement.mp4",
+  "sha": "02910f2b3fa816332a365aa057ddcccb0c26118b",
+  "opening_line": "Renting out without a proper agreement? Our legal support takes care of it."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day09_Accounts.mp4",
+  "sha": "83b710c399c152a1446dbae7142c85ddcfbdab6f",
+  "opening_line": "Where did the rent money go? Accounting you can trust."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day10_Live_View.mp4",
+  "sha": "c1d5650b98409898136e052ba9817a8491dcc365",
+  "opening_line": "Miles away. Your home is still in view. Your home. Always in view."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day11_True_Story.mp4",
+  "sha": "632e8ce5653fa80d6a8074ef2d4ec9d2d3eb91a5",
+  "opening_line": "He paid a painter in advance. A true story. It’s why we exist."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day12_Five_Signs.mp4",
+  "sha": "31147775dfa5dc5cd46a87eba8339a25224c45ca",
+  "opening_line": "5 signs your home in India needs attention One call. We’ll look into it."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day13_Bills.mp4",
+  "sha": "7eda095f567dc65fb7957af96d7c267d028754c0",
+  "opening_line": "Bills don’t stop when you move abroad. We keep them in order."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day14_Painting.mp4",
+  "sha": "da3ae84487e7be9e112711c92a3270ff78ef7a3c",
+  "opening_line": "Fresh paint. Fresh start. We paint it like our own."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day15_One_Leak.mp4",
+  "sha": "c75a18559418c07312bb0c14c1866416e197d6be",
+  "opening_line": "One small leak. We fix it while it’s small."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day16_Wiring.mp4",
+  "sha": "08d7e3b2262417064a3252b41552dd17b813db66",
+  "opening_line": "Old wiring doesn’t send a warning. Safe home. Safe family."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day17_Keys.mp4",
+  "sha": "ed304e6b504121dd9e872a62e599809f90eed242",
+  "opening_line": "Who has the keys to your home in India? We guard them like family."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day18_Two_AM.mp4",
+  "sha": "02b69c7d40d2e786a23e4de33ab4006ee8fdd5ca",
+  "opening_line": "It’s 2 AM in New York. Let him call us."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day19_Holiday_Visit.mp4",
+  "sha": "c7a5d5497fedc9d2c205cd7405daa2b0d90f7688",
+  "opening_line": "Coming home for the holidays? Just come home. We’ll do the rest."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day20_Our_Promise.mp4",
+  "sha": "68a70a3204bc56abb4fe4e27483b755682de750f",
+  "opening_line": "What we promise you All services, in trust."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day21_One_Call.mp4",
+  "sha": "c2ef238c30277819e3b4d6e247b7a9a37457659b",
+  "opening_line": "6 jobs. 6 different people? Or one call. One call. Everything handled."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day22_Your_Site.mp4",
+  "sha": "4ffd8784f73f5389f3f2836960d103788cb8a6b7",
+  "opening_line": "Own a site in India? Someone should watch it. We watch it, so you don’t worry."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day23_Before_You_Sell.mp4",
+  "sha": "5020c9a68e2ebb743d4625df40266062cfa7ba52",
+  "opening_line": "Selling soon? Fix it first. A cared-for home sells easier."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day24_Where_We_Work.mp4",
+  "sha": "b606a9016ea3441032098dbe3e9e2f6250402c00",
+  "opening_line": "Where is your home in India? Wherever you are, we are near it."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day25_Ask_First.mp4",
+  "sha": "cfcc5ee683fd39f7cfc218d08e7f0255a17f94b5",
+  "opening_line": "Hiring someone to manage your home? Ask these first. Ask us. We welcome every question."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day26_Inherited_Home.mp4",
+  "sha": "44a16b20f701183582a33864d48135a9daa0f398",
+  "opening_line": "Inherited a home in India? We help with every step."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day27_Sleep_Well.mp4",
+  "sha": "7bcfa534a362e64d4cbe8561da9e9f513e9f594a",
+  "opening_line": "Sleep well in Sydney. That’s what peace of mind feels like."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day28_Coming_Back.mp4",
+  "sha": "eff27a11e8c7c7b4ba3f21c88bbbf1b780f3c927",
+  "opening_line": "Planning to come back one day? Home will be waiting."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day29_Family.mp4",
+  "sha": "1f1acaac5092255c89a01a746d33127f66e6a12d",
+  "opening_line": "Not a vendor. Family. More than business. A family connect."
+ },
+ {
+  "file": "daily/GoodSamaritan_Day30_One_Decision.mp4",
+  "sha": "855d532ab9acaac4477e5d950ccc247c9fbc50fd",
+  "opening_line": "Still worrying about your home in India? One decision. Years of peace."
+ },
+ {
+  "file": "jamp/JAMP_AS01_GST_Notice.mp4",
+  "sha": "042988de83b41a9426985812a68eba312811a054",
+  "opening_line": "Got a GST notice? Don't panic."
+ },
+ {
+  "file": "jamp/JAMP_AS02_Input_Credit.mp4",
+  "sha": "bf88395bc5f2d793074824fc64e3495bd3d6fae8",
+  "opening_line": "Missed input tax credit is money lost."
+ },
+ {
+  "file": "jamp/JAMP_AS03_Books_Ready.mp4",
+  "sha": "08cb5ba9a277b6c1f05909eb511aa47927b0486b",
+  "opening_line": "Your books, ready every month."
+ },
+ {
+  "file": "jamp/JAMP_AS04_Audit_Season.mp4",
+  "sha": "018d33253fdb6f9e03df83c3c9ab5bd0069bf612",
+  "opening_line": "Audit season, without the stress."
+ },
+ {
+  "file": "jamp/JAMP_AS05_New_Business.mp4",
+  "sha": "d1b105fb15e4ef121bd98e53166a82fd913c341e",
+  "opening_line": "New business near Mahadevapura? Get GST-ready from day one."
+ },
+ {
+  "file": "jamp/JAMP_IT01_Slow_Laptop.mp4",
+  "sha": "56260675601d3c58356b71cbce9be20c19ff63e6",
+  "opening_line": "Laptop slow? Don't buy a new one yet."
+ },
+ {
+  "file": "jamp/JAMP_IT02_Backup.mp4",
+  "sha": "f664151a9c89cb85deda0c71347f8b1ed98c0a82",
+  "opening_line": "When did you last test your backup?"
+ },
+ {
+  "file": "jamp/JAMP_IT03_CCTV.mp4",
+  "sha": "1e19f3d95df92e25aec5c06e91a44d58d69e38a9",
+  "opening_line": "Keep an eye on what matters. CCTV for shops, clinics and offices."
+ },
+ {
+  "file": "jamp/JAMP_IT04_New_Office.mp4",
+  "sha": "3228acb7865fb49eca4cec221e424333bf01347a",
+  "opening_line": "New office? One call for all your IT."
+ },
+ {
+  "file": "jamp/JAMP_IT05_Weak_Password.mp4",
+  "sha": "4f43f796c738a3deca2fe94b7f841efaec6a2134",
+  "opening_line": "One weak password can stop your whole business."
+ },
+ {
+  "file": "jamp/JAMP_RE01_Next_Whitefield.mp4",
+  "sha": "0e468182f1b274f1c6864f9e062fd44c92197afb",
+  "opening_line": "Hoskote is the next Whitefield. Are you in?"
+ },
+ {
+  "file": "jamp/JAMP_RE02_Four_Papers.mp4",
+  "sha": "cd82fbf49c0836182200882cce0edbd107d6c43c",
+  "opening_line": "Don't buy a plot without checking these 4 papers."
+ },
+ {
+  "file": "jamp/JAMP_RE03_Selling_Land.mp4",
+  "sha": "d24e6842fa68a6ef6926d5761774a87d7071bbdd",
+  "opening_line": "Selling land in Hoskote? We make it simple."
+ },
+ {
+  "file": "jamp/JAMP_RE04_Whitefield_Buyers.mp4",
+  "sha": "c8a2cdf771fba707e147311154d84b26aaa72021",
+  "opening_line": "Working in Whitefield? Your plot in Hoskote is closer than you think."
+ },
+ {
+  "file": "jamp/JAMP_RE05_Three_Options.mp4",
+  "sha": "a5894e0f7a179a963b5493e6d5a47e4c4759c161",
+  "opening_line": "Your budget. 3 options. Today."
+ },
+ {
+  "file": "library/GoodSamaritan_10_Letter_From_Home.mp4",
+  "sha": "2b0ea31e7006d2340a0d4d9224a0a2257fdebc86",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_1_NRI_Services.mp4",
+  "sha": "d2b3aec018312da7184a0daed05619c13fe87b9b",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_2_Founder_Story.mp4",
+  "sha": "2a50d54b9edee2bb43cf29ef4f65562aa7ddde9e",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_3_Locked_Flat.mp4",
+  "sha": "e39b0c021bdef922ef0d569e625f6bdbc60e9ae7",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_4_Buy_Sell.mp4",
+  "sha": "3fd08d58d2d53963393c24f6f58bd2f0bf4e6a8c",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_5_Home_Still_Home.mp4",
+  "sha": "234197a0ad5fa59e862537f7617b953dd07c505e",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_6_Home_Still_Home_Sunrise.mp4",
+  "sha": "be38d0f2d6113f4c089d6c542f6a6de28a44e03e",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_7_Live_View_Sunrise.mp4",
+  "sha": "b96b9b9c488599e6f2d65a90364bd3072d0edae3",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_8_Live_View_CCTV.mp4",
+  "sha": "354eda48721b81eb37a0e710383e7ae59da41a79",
+  "opening_line": ""
+ },
+ {
+  "file": "library/GoodSamaritan_9_One_Message.mp4",
+  "sha": "64d32731104adf1704aa5f81382ce700e68f611f",
+  "opening_line": ""
+ }
+]
